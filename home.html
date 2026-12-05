@@ -193,7 +193,7 @@
                         <div class="form-group">
                             <label>EMAIL / WHATSAPP NUMBER</label>
                             <input type="text"
-                                   placeholder="+94 77 123 4567">
+                                   placeholder="+94 77 123 4567" id="email">
                         </div>
 
                     </div>
@@ -232,7 +232,7 @@
                     </div>
 
 
-                    <button type="submit">
+                    <button type="submit" onclick="sendMessage()">
                         Send Inquiry / Request <span>➤</span>
                     </button>
 
@@ -253,7 +253,7 @@
                         <h3>+94 11 234 5678</h3>
                     </div>
 
-                    <a href="#">WhatsApp +94 77 123 4567</a>
+                    <a href="#" id="whatsapp-btn" class="wtsp-btn">WhatsApp +94 77 123 4567</a>
 
                 </div>
 
@@ -312,7 +312,27 @@
             </div>
 
         </div>
-
     </section>
+
+<script>
+    function sendMessage() {
+        const emailInput= document.getElementById("email");
+        if (emailInput.value.trim() === "") {
+            alert("Please enter your email or WhatsApp number.");
+            return false;
+        }
+
+        alert("Thank you for your inquiry! Our team will respond within 15 minutes.");
+    }
+    const whatsappBtn = document.getElementById("whatsapp-btn");
+    const whatsappNumber = "+94771234567"; // Replace with your WhatsApp number
+
+    whatsappBtn.addEventListener("click", function(event) {
+        event.preventDefault();
+        const message = encodeURIComponent("Hello LankaDrive, I would like to inquire about vehicle rentals and travel options.");
+        const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${message}`;
+        window.open(whatsappUrl, "_blank");
+    });
+</script>
 </body>
 </html>

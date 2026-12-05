@@ -99,6 +99,12 @@ a {
     padding: 22px;
     border-radius: 13px;
     min-height: 205px;
+    transition: 0.3s;
+}
+
+.feature-card:hover {
+    background-color: #e5ebff;
+    transform: translateY(-3px);
 }
 
 .feature-icon {
@@ -111,7 +117,7 @@ a {
     align-items: center;
     justify-content: center;
     font-size: 20px;
-    margin-bottom: 12px;
+
 }
 
 .feature-card h3 {
@@ -125,7 +131,19 @@ a {
     margin-bottom: 15px;
 }
 
-.feature-card a {
+.wtsp-btn {
+    width: 40%;
+    background-color: #12833f;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 3px 5px rgba(0, 0, 0, 0.15);
+    transition: 0.3s;
+}
+.feature-card a{
     color: #08713e;
     font-size: 11px;
     font-weight: bold;
@@ -266,7 +284,7 @@ a {
     border-radius: 12px;
     padding: 15px;
     display: flex;
-    align-items: center;
+    align-items:center;
     justify-content: space-between;
     gap: 10px;
 }
@@ -281,8 +299,8 @@ a {
 }
 
 .phone-card a {
-    background-color: #a3f4b1;
-    color: #075e32;
+    background-color: #168449;
+    color: white;
     padding: 8px;
     border-radius: 6px;
     font-size: 10px;
