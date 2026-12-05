@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="styles.css" rel="stylesheet">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <section class="main-content">
+        <div class="container">
+
+            <!--hero section-->
+            <div class="hero-title">
+                <nav class="nav2">
+                    <a href="#">Home</a> <span class="current">Vehicles</span></a>
+                </nav>
+                <h1>Choose Your Ride Across Sri Lanka</h1>
+                <p class="hero-msg"> Curated scootes,authentic tuk-tuks, and overland vahicals equipped for coastai
+                    highways and
+                    <br> highland climbs,instant AAC permit endorsememt support included.
+                </p>
+            </div>
+        </div>
+
+        <section class="search-bar">
+            <div class="search-field">
+                <label>
+                    <svg class="location-icon" xmlns="http://w3.org" width="24" height="24" viewBox="0 0 24 24"
+                        fill="currentColor">
+                        <path
+                            d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+                    </svg>
+                    PICKUP & RETURN HUB
+                </label>
+                <div class="select-location">
+                    <select id="select-place">
+                        <option value="Mirissa Coastal Hub">Mirissa Coastal Hub</option>
+                        <option value="Colombo Airport BIA">Colombo Airport BIA</option>
+                        <option value="Galle Fort Heritage">Galle Fort Heritage</option>
+                        <option value="Ella Town Highlands">Ella Town Highlands</option>
+                        <option value="Kandy Lake Central">Kandy Lake Central</option>
+                    </select>
+                </div>
+
+            </div>
+
+            <div class="search-field">
+                <label>
+                    <svg xmlns="http://w3.org" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.11 0-1.99.9-1.99 2L3 20a2 2 0 0 0 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V10h14v10zM9 14H7v-2h2v2zm4 0h-2v-2h2v2zm4 0h-2v-2h2v2zm-8 4H7v-2h2v2zm4 0h-2v-2h2v2zm4 0h-2v-2h2v2z" />
+                    </svg>
+
+                    PICKUP DATE
+                </label>
+                <input type="date" id="pickupDate" value="2024-10-24">
+            </div>
+
+            <div class="search-field">
+                <label>
+                    <svg xmlns="http://w3.org" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.11 0-1.99.9-1.99 2L3 20a2 2 0 0 0 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V10h14v10zm-2.53-7.94-1.06-1.06-4.88 4.88-2.12-2.12-1.06 1.06 3.18 3.18 5.94-5.94z" />
+                    </svg>
+
+                    RETURN DATE
+                </label>
+                <input type="date" id="returnDate" value="2024-10-28">
+            </div>
+
+        </section>
+
+        <!--Category bar>-->
+        <section class="category-bar">
+            <div class="category-card" id="category-card">
+                <button class="category-active" data-category="all">
+                    <svg class="all-vehical-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                        viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" class="lucide lucide-car-front preview-icon">
+                        <path d="m21 8-2 2-1.5-3.7A2 2 0 0 0 15.646 5H8.4a2 2 0 0 0-1.903 1.257L5 10 3 8" />
+                        <path d="M7 14h.01" />
+                        <path d="M17 14h.01" />
+                        <rect width="18" height="8" x="3" y="10" rx="2" />
+                        <path d="M5 18v2" />
+                        <path d="M19 18v2" />
+                    </svg>
+                    All vehicals
+                </button>
+            </div>
+
+            <div class="category-card" id="category-card">
+                <button class="category" data-category="scooter">
+                    <svg class="scooter icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                        viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" class="lucide lucide-scooter preview-icon">
+                        <path d="M21 4h-3.5l2 11.05" />
+                        <path d="M6.95 17h5.142c.523 0 .95-.406 1.063-.916a6.5 6.5 0 0 1 5.345-5.009" />
+                        <circle cx="19.5" cy="17.5" r="2.5" />
+                        <circle cx="4.5" cy="17.5" r="2.5" />
+                    </svg>
+                    Scooters
+                </button>
+            </div>
+
+            <div class="category-card" id="category-card">
+                <button class="category" data-category="tuk">
+                    <svg class="tuk-tuk icon" xmlns="http://w3.org" width="24" height="24" viewBox="0 0 24 24"
+                        fill="currentColor">
+                        <path
+                            d="M18 11c0-3.31-2.69-6-6-6H6C4.9 5 4 5.9 4 7v7c0 1.1.9 2 2 2h.18C6.6 17.16 7.7 18 9 18s2.4-.84 2.82-2h3.36c.42 1.16 1.52 2 2.82 2 1.66 0 3-1.34 3-3 0-1.48-1.08-2.71-2.5-2.95L18 11zM6 7h4v4H6V7zm3 9.5c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zm3-5.5V7c2.21 0 4 1.79 4 4h-4zm6 5.5c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5z" />
+                    </svg>
+                    Three wheelers/Tuk-tuks
+                </button>
+            </div>
+
+            <div class="category-card" id="category-card">
+                <button class="category" data-category="cars">
+                    <svg class="car icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                        fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        class="lucide lucide-car preview-icon">
+                        <path
+                            d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2" />
+                        <circle cx="7" cy="17" r="2" />
+                        <path d="M9 17h6" />
+                        <circle cx="17" cy="17" r="2" />
+                    </svg>
+                    cars & vans
+                </button>
+            </div>
+
+            <div class="sort-control">
+                <label for="sortSelect">Sort:</label>
+                <select id="sortSelect">
+                    <option value="price-asc">Price: Low to High</option>
+                    <option value="price-desc">Price: High to Low</option>
+                    <option value="rating-desc">Top Rated</option>
+                </select>
+            </div>
+        </section>
+
+        <!--Vehical Grid-->
+        <section class="vehical-grid" id="vehical-gid">
+
+            <!--card1-->
+            <artical class="vehical-card" data-category="scooter" data-price="48" data-rating="4.9">
+
+                <div class="vehical-image">
+                    <span class="ribbon">🏅 Popular in Mirissa & Weligama</span>
+                    <img src="images/honda-dio-110-scooter.avif" alt="Honda scooter">
+
+                </div>
+
+                <div class="rating">★ 4.9 (184 reviews)</div>
+
+                <div class="card-content">
+
+                    <div class="vehical-type">
+                        <span> AUTOMATIC SCOOTER </span>
+                        <em>Self-Drive</em>
+                    </div>
+
+                    <h2>Honda Dio</h2>
+
+                    <div class="specs">
+                        <span>▣ Automatic</span>
+                        <span>♧ 45 km/l</span>
+                        <span>▣ USB Charger</span>
+                    </div>
+
+                    <div class="price-row">
+                        <span>$12 / day<small>Daily rate</small></span>
+                        <strong>$48<small>Total for 4 Days</small></strong>
+                    </div>
+
+                    <ul class="benefits">
+                        <li>IDP + AAC Sri Lanka Permit</li>
+                        <li>Helmet & Phone Mount</li>
+                        <li>Refundable Security Deposit</li>
+                    </ul>
+
+                    <button class="book-button">Book →</button>
+
+                </div>
+
+            </artical>
+
+            <!--card2-->
+            <artical class="vehical-card" data-category="scooter" data-price="60" data-rating="4.95">
+
+                <div class="vehical-image">
+                    <span class="ribbon">🏅 Best for Ella Hills </span>
+                    <img src="images/tvs ntorq 125cc race edition.jpg" alt="tvs ntorq 125cc scooter">
+
+                </div>
+
+                <div class="rating">★ 4.95 (96 reviews)</div>
+
+                <div class="card-content">
+
+                    <div class="vehical-type">
+                        <span> HIGH TORQUE SCOOTER </span>
+                        <em>Self-Drive</em>
+                    </div>
+
+                    <h2>TVS Ntorq 125cc Race Edition</h2>
+
+                    <div class="specs">
+                        <span>▣ 125cc Disc </span>
+                        <span>♧ Dual Visor Helmets</span>
+                        <span>▣ Dual Visor Helmets</span>
+                    </div>
+
+                    <div class="price-row">
+                        <span>$15 / day<small>Daily rate</small></span>
+                        <strong>$60<small>Total for 4 Days</small></strong>
+                    </div>
+
+                    <ul class="benefits">
+                        <li>IDP + AAC Local Permit pre-verified</li>
+                        <li>2 Helmets with Visor</li>
+                        <li>Refundable Deposit / Zero Excess option</li>
+                    </ul>
+
+                    <button class="book-button">Book →</button>
+
+                </div>
+
+            </artical>
+
+
+            <!--card3-->
+            <artical class="vehical-card" data-category="tuk" data-price="72" data-rating="4.98">
+
+                <div class="vehical-image">
+                    <span class="ribbon">🏅 Ultimate Ceylon Adventure</span>
+                    <img src="images/bajaj re 4s classic tuk tuk.webp" alt="Bajaj RE 4S Classic Tuk-Tuk">
+                </div>
+
+                <div class="rating">★ 4.98 (312 reviews)</div>
+
+                <div class="card-content">
+
+                    <div class="vehical-type">
+                        <span>THREE-WHEELER</span>
+                        <em>Lesson Incl.</em>
+                    </div>
+
+                    <h2>Bajaj RE 4S Classic Tuk-Tuk</h2>
+
+                    <div class="specs">
+                        <span>▣ 4-Speed Manual</span>
+                        <span>♧ 3 Passengers</span>
+                        <span>▣ Bluetooth Audio</span>
+                    </div>
+
+                    <div class="price-row">
+                        <span>$18 / day<small>Daily rate</small></span>
+                        <strong>$72<small>Total for 4 Days</small></strong>
+                    </div>
+
+                    <ul class="benefits">
+                        <li>Sri Lankan Tourist Tuk-Tuk Permit included</li>
+                        <li>90-min Driving Lesson & Test</li>
+                        <li>Roadside Recovery</li>
+                    </ul>
+
+                    <button class="book-button">Book →</button>
+
+                </div>
+
+            </artical>
+
+
+            <!--card4-->
+            <artical class="vehical-card" data-category="scooter" data-price="88" data-rating="4.91">
+
+                <div class="vehical-image">
+                    <span class="ribbon">🏅 Coastal Premium Cruise</span>
+                    <img src="images/vespa primavera mint.jpg" alt="Vespa Primavera 125cc">
+                </div>
+
+                <div class="rating">★ 4.91 (84 reviews)</div>
+
+                <div class="card-content">
+
+                    <div class="vehical-type">
+                        <span>RETRO CLASSIC</span>
+                        <em>Boutique</em>
+                    </div>
+
+                    <h2>Vespa Primavera 125cc (Mint)</h2>
+
+                    <div class="specs">
+                        <span>▣ ABS Brakes</span>
+                        <span>♧ Tan Leather Seat</span>
+                        <span>▣ Rear Chrome Rack</span>
+                    </div>
+
+                    <div class="price-row">
+                        <span>$22 / day<small>Daily rate</small></span>
+                        <strong>$88<small>Total for 4 Days</small></strong>
+                    </div>
+
+                    <ul class="benefits">
+                        <li>IDP + AAC Local Permit</li>
+                        <li>Premium Retro Helmets</li>
+                        <li>Front / Rear Rack attachment on request</li>
+                    </ul>
+
+                    <button class="book-button">Book →</button>
+
+                </div>
+
+            </artical>
+
+
+            <!--card5-->
+            <artical class="vehical-card" data-category="car" data-price="128" data-rating="4.88">
+
+                <div class="vehical-image">
+                    <span class="ribbon">🏅 A/C Comfort & Fuel Saver</span>
+                    <img src="images/suzuki wagon r fx.webp" alt="Suzuki Wagon R FX">
+                </div>
+
+                <div class="rating">★ 4.88 (142 reviews)</div>
+
+                <div class="card-content">
+
+                    <div class="vehical-type">
+                        <span>COMPACT HATCHBACK</span>
+                        <em>Self-Drive</em>
+                    </div>
+
+                    <h2>Suzuki Wagon R FX</h2>
+
+                    <div class="specs">
+                        <span>▣ 4 Seats</span>
+                        <span>♧ High Power A/C</span>
+                        <span>▣ Mild Hybrid</span>
+                    </div>
+
+                    <div class="price-row">
+                        <span>$32 / day<small>Daily rate</small></span>
+                        <strong>$128<small>Total for 4 Days</small></strong>
+                    </div>
+
+                    <ul class="benefits">
+                        <li>Standard Car IDP / Sri Lanka AAC</li>
+                        <li>Verification nationwide</li>
+                        <li>Refundable Deposit</li>
+                    </ul>
+
+                    <button class="book-button">Book →</button>
+
+                </div>
+
+            </artical>
+
+            <!--card6-->
+            <artical class="vehical-card" data-category="car" data-price="300" data-rating="4.97">
+
+                <div class="vehical-image">
+                    <span class="ribbon">🏅 Family & Surf Group</span>
+                    <img src="images/toyota kdh high roof commuter.webp" alt="Toyota KDH High-Roof Commuter">
+                </div>
+
+                <div class="rating">★ 4.97 (220 reviews)</div>
+
+                <div class="card-content">
+
+                    <div class="vehical-type">
+                        <span>TOURING VAN</span>
+                        <em>Chauffeur Opt.</em>
+                    </div>
+
+                    <h2>Toyota KDH High-Roof Commuter</h2>
+
+                    <div class="specs">
+                        <span>▣ 10–12 Seats</span>
+                        <span>♧ Dual Zone A/C</span>
+                        <span>▣ 8 Large Bags</span>
+                    </div>
+
+                    <div class="price-row">
+                        <span>$75 / day<small>Daily rate</small></span>
+                        <strong>$300<small>Total for 4 Days</small></strong>
+                    </div>
+
+                    <ul class="benefits">
+                        <li>Self-Drive or Licensed English Chauffeur</li>
+                        <li>Islandwide 24/7 Roadside Assistance</li>
+                        <li>Full Tag Pre-Check</li>
+                    </ul>
+
+                    <button class="book-button">Book →</button>
+
+                </div>
+
+            </artical>
+
+
+
+
+
+
+
+
+
+        </section>
+
+</body>
+
+</html>
