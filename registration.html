@@ -1,0 +1,343 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LankaDrive - Register</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <!-- Registration Heading -->
+
+        <div class="registration-heading">
+
+            <span class="tag">🛡️ Tourist Identity & Rental Verification</span>
+
+            <h1>Create Your Rider Account</h1>
+
+            <p>
+                Complete your travel credentials once to unlock instant
+                coastal scooter, safari 4×4, and island-wide tuk-tuk
+                rentals with certified AAC road permits.
+            </p>
+
+        </div>
+
+
+        <!-- Google Login -->
+
+        <div class="login">
+            <span class="google-icon">ɢ</span>
+            Auto-fill with Google (Gmail)
+        </div>
+
+
+        <div class="separator">
+            <span>OR FILL DETAILS MANUALLY</span>
+        </div>
+
+
+        <form action="#" method="post" >
+
+            <!-- Traveler Credentials -->
+
+            <section class="credentials">
+
+                <h2>
+                    <span class="number">1</span>
+                    Traveler Credentials
+                </h2>
+
+
+                <div class="form-grid">
+
+                    <!-- Full Name -->
+
+                    <div class="form-group">
+
+                        <label for="fullname">
+                            FULL LEGAL NAME <span>*</span>
+                        </label>
+
+                        <div class="input-box">
+                            <input type="text" id="fullname"
+                                   placeholder="e.g., Samantha Perera"
+                                   required>
+
+                            <span>♟️</span>
+                        </div>
+
+                        <small>
+                            Exactly as printed on your international passport
+                        </small>
+
+                    </div>
+
+
+                    <!-- Email -->
+
+                    <div class="form-group">
+
+                        <label for="email">
+                            EMAIL ADDRESS (GMAIL) <span>*</span>
+                        </label>
+
+                        <div class="input-box">
+                            <input type="email" id="email"
+                                   placeholder="traveler.samantha@gmail.com"
+                                   required>
+
+                            <span>📩</span>
+                        </div>
+
+                        <small>
+                            Booking vouchers & permits sent here
+                        </small>
+
+                    </div>
+
+
+                    <!-- Nationality -->
+
+                    <div class="form-group">
+
+                        <label for="country">
+                            NATIONALITY / COUNTRY <span>*</span>
+                        </label>
+
+                        <div class="input-box">
+                            <select id="country" required>
+
+                                <option value="">
+                                    Select origin country
+                                </option>
+
+                                <option>Sri Lanka</option>
+                                <option>United Kingdom</option>
+                                <option>United States</option>
+                                <option>Australia</option>
+                                <option>Germany</option>
+                                <option>France</option>
+                                <option>India</option>
+
+                            </select>
+
+                            <span>🌐</span>
+                        </div>
+
+                        <small>
+                            Used for Sri Lanka tourist verification status
+                        </small>
+
+                    </div>
+
+
+                    <!-- Passport Number -->
+
+                    <div class="form-group">
+
+                        <label for="passport">
+                            PASSPORT / NATIONAL ID NO. <span>*</span>
+                        </label>
+
+                        <div class="input-box">
+                            <input type="text" id="passport"
+                                   placeholder="E.G., PA8921045"
+                                   required>
+
+                            <span>✈︎</span>
+                        </div>
+
+                        <small>
+                            Required by Department of Motor Traffic (DMT)
+                        </small>
+
+                    </div>
+
+
+                    <!-- WhatsApp Number -->
+
+                    <div class="form-group">
+
+                        <label for="phone">
+                            WHATSAPP PHONE NUMBER <span>*</span>
+                        </label>
+
+                        <div class="input-box">
+                            <select class="country-code">
+                                <option>🇬🇧 +44</option>
+                                <option>🇱🇰 +94</option>
+                                <option>🇺🇸 +1</option>
+                                <option>🇮🇳 +91</option>
+                                <option>🇦🇺 +61</option>
+                            </select>
+
+                            <input type="tel" id="phone"
+                                   placeholder="7700 900077"
+                                   required>
+
+                            <span>📞</span>       
+                        </div>
+
+                        <small>
+                            Driver dispatch and vehicle lockbox codes will arrive here
+                        </small>
+
+                    </div>
+
+
+                    <!-- Driving License -->
+
+                    <div class="form-group">
+
+                        <label for="license">
+                            DRIVING LICENSE / IDP NO. <span>*</span>
+
+                            <span class="prefill">AAC PRE-FILL</span>
+                        </label>
+
+                        <div class="input-box">
+                            <input type="text" id="license"
+                                   placeholder="E.G., IDP-2024-8849"
+                                   required>
+
+                            <span>🪪</span>
+                        </div>
+
+                        <small class="green-text">
+                            Automobile Association of Ceylon (AAC)
+                            endorsement pre-filled
+                        </small>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- Document Verification -->
+
+            <section class="document-section">
+
+                <div class="document-heading">
+
+                    <h2>
+                        <span class="number">2</span>
+                        Digital Document Verification
+                    </h2>
+
+                    <span>Encrypted storage (GDPR)</span>
+
+                </div>
+
+
+                <div class="document-grid">
+
+                    <!-- Face Photo -->
+
+                    <label class="upload-card">
+
+                        <div class="upload-icon">📷</div>
+
+                        <h3>Face Photo</h3>
+
+                        <p>Used for profile & pick-up check</p>
+
+                        <span>JPG, PNG UP TO 5MB</span>
+
+                        <input type="file" accept="image/*">
+
+                    </label>
+
+                    <!-- Passport -->
+
+                    <label class="upload-card">
+
+                        <div class="upload-icon">✈︎</div>
+
+                        <h3>Passport / NIC</h3>
+
+                        <p>Clear photo of bio page</p>
+
+                        <span>PDF, JPG UP TO 10MB</span>
+
+                        <input type="file" accept=".pdf,image/*">
+
+                    </label>
+
+
+                    <!-- Driving License -->
+
+                    <label class="upload-card">
+
+                        <div class="upload-icon">🪪</div>
+
+                        <h3>Driver License / IDP</h3>
+
+                        <p>Front & back or IDP permit</p>
+
+                        <span>BOTH SIDES REQUIRED</span>
+
+                        <input type="file" accept=".pdf,image/*">
+
+                    </label>
+
+                </div>
+
+            </section>
+
+            <!-- Confirmation -->
+
+            <div class="confirmation">
+
+                <input type="checkbox" id="confirm" required>
+
+                <label for="confirm">
+                    I confirm that these identity credentials and driver
+                    licenses are genuine, currently valid, and authorize
+                    LankaDrive Mobility Ltd. to automatically process
+                    official Automobile Association of Ceylon (AAC)
+                    temporary driving endorsements on my behalf.
+                </label>
+
+            </div>
+
+            <button type="submit" class="register-btn">Create Account & Start Booking</button>
+
+            <!-- Sign In -->
+
+            <p class="signin-text">
+                Already registered with LankaDrive?
+                <a href="login.html">Sign In</a>
+            </p>
+
+            <!-- Security Information -->
+
+            <div class="info">
+
+                <span>♙ 256-Bit SSL Encrypted</span>
+
+                <span>•</span>
+
+                <span>🌟 SLTDA Certified Mobility Operator</span>
+
+                <span>•</span>
+
+                <span>♧ Instant AAC Endorsement Support</span>
+
+            </div>
+
+        </form>
+
+    </main>
+
+</body>
+</html>
